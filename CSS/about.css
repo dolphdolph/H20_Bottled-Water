@@ -1,0 +1,211 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  color: #134e4a;
+  background: #e6fffb;
+}
+
+
+.container {
+  gap: 16px;
+  padding: 16px;
+  min-height: 100vh;
+  display: grid;
+
+  grid-template-columns: 200px 1fr 200px;
+  grid-template-rows: auto auto 1fr auto;
+
+  grid-template-areas:
+    "header nav nav"
+    "content content content"
+    "footer footer footer";
+}
+
+
+.header {
+  grid-area: header;
+  background: linear-gradient(135deg, #0f766e, #14b8a6);
+  padding: 10px 16px;
+  height: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+}
+
+.header img {
+  width: 4.5rem;
+  height: 4.5rem;
+  object-fit: cover;
+  border-radius: 100px;
+  border: 3px solid white;
+}
+
+
+.nav {
+  grid-area: nav;
+  background: #14b8a6;
+  padding: 0 20px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  height: 70px;
+  position: relative;
+  border-radius: 10px;
+}
+
+.nav h1 {
+  position: absolute;
+  left: 40%;
+  transform: translateX(-50%);
+  margin: 0;
+  color: white;
+  font-size: 1.4rem;
+}
+
+.nav ul {
+  display: flex;
+  list-style: none;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  padding: 7px 16px;
+  border-radius: 999px;
+  transition: 0.25s ease;
+}
+
+.nav a:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+
+.main {
+  grid-area: content;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+
+.content-card {
+  background: white;
+  max-width: 720px;
+  width: 100%;
+  padding: 42px 38px;
+  border-radius: 16px;
+  text-align: center;
+  color: #134e4a;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.08);
+}
+
+.content-card h1 {
+  color: #0f766e;
+  margin-top: 0;
+  margin-bottom: 18px;
+  font-size: 3rem;
+}
+
+.content-card p {
+  line-height: 1.7;
+  margin: 14px 0;
+}
+.brief__description{
+    font-size: 1rem;
+}
+.contact{
+    font-size: 8px;
+}
+
+.footer {
+  grid-area: footer;
+  background: white;
+  border-radius: 10px;
+  margin-top: 8px;
+}
+
+
+.social__container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  padding: 28px 10px;
+}
+
+
+.social__container a {
+  position: relative;
+  background: transparent;        
+  color: #134e4a;
+  padding: 1em;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: 0.2s ease;
+}
+
+
+.social__container svg {
+  height: 28px;
+  fill: currentColor;             
+}
+
+
+.social__container a:hover {
+  background: var(--accent-color);
+  color: white;
+}
+
+
+.social__container a::before {
+  content: attr(data-social);
+  position: absolute;
+  background: var(--accent-color);
+  color: white;
+  padding: 0.45em 0.9em;
+  border-radius: 100px;
+  opacity: 0;
+  transform: translateY(-30px);
+  transition: 0.2s ease;
+  font-size: 0.85rem;
+}
+
+.social__container a:hover::before {
+  opacity: 1;
+  transform: translateY(-52px);
+}
+
+/* TEAL BUTTON */
+.btn-teal {
+  display: inline-block;
+  background: #0f766e;
+  color: white;
+  padding: 10px 22px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.25s ease;
+  box-shadow: 0 4px 12px rgba(15,118,110,0.25);
+  margin-top: 10px;
+}
+
+.btn-teal:hover {
+  background: #14b8a6;
+  transform: translateY(-2px);
+}

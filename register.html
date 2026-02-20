@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/register.css">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <title>H₂O</title>
+</head>
+
+<body>
+
+    
+    <header class="top">
+        <div class="brand">
+            H₂O
+        </div>
+
+        <nav class="navigation">
+            <ul>
+                <li><a href="index.html">Product</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+  
+    <div class="main__wrap">
+
+        
+        <div class="registration">
+            <form id="loginForm">
+
+                <label for="Fname">First Name:</label>
+                <input type="text" id="Fname" placeholder="First Name" required>
+
+                <label for="Mname">Middle Name:</label>
+                <input type="text" id="Mname" placeholder="Middle Name">
+
+                <label for="Lname">Last Name:</label>
+                <input type="text" id="Lname" placeholder="Last Name" required>
+
+                <label for="age">Age:</label>
+                <input type="number" id="age" placeholder="Age" required min="1">
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" placeholder="Email" required>
+
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+
+        
+        <div class="table_container">
+
+            <table id="tableInfo">
+                <thead>
+                    <tr>
+                        <th>First Name</th>
+                        <th>Middle Name</th>
+                        <th>Last Name</th>
+                        <th>Age</th>
+                        <th>Email</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+
+            <div class="table_footer">
+                <button type="button" id="removeLast" class="pop-btn">
+                    Pop Last Entry
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/register.js"></script>
+
+</body>
+</html>
